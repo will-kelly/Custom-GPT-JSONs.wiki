@@ -93,10 +93,3 @@ Thanks for the clarification. Here’s a revised version of your **Custom GPT JS
 
 ---
 
-Would you like:
-
-* A `.json` file download of this GPT?
-* A **Notion doc template** for policies to pair with it?
-* A **GitHub repo README** if you're planning to open-source or share?
-
-Let me know how far you want to take this.
