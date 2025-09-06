@@ -92,4 +92,99 @@ Thanks for the clarification. Here’s a revised version of your **Custom GPT JS
 * ✅ Usable by non-writers for fast documentation generation
 
 ---
+Here are clear, step-by-step directions for using the `NotionPolicyWriterGPT.json` file to create your Custom GPT in ChatGPT:
+
+---
+
+## 🛠️ How to Install and Use NotionPolicyWriterGPT
+
+This guide walks you through uploading and activating the `NotionPolicyWriterGPT` configuration so you can use it to draft policies and procedures in Notion.
+
+---
+
+### ✅ Prerequisites
+
+* A **ChatGPT Plus** account (required to create and use Custom GPTs)
+* The `NotionPolicyWriterGPT.json` file (included in your download package)
+
+---
+
+### 📥 Step 1: Go to the Custom GPTs Page
+
+1. Visit [https://chat.openai.com/gpts](https://chat.openai.com/gpts)
+2. Click **“Explore GPTs”** (if you're not already in the GPT builder interface)
+
+---
+
+### 🧱 Step 2: Start Building a New GPT
+
+1. Click the **“Create”** button (top-right)
+2. In the builder interface, click **“Import from JSON”** (in the bottom right of the first page)
+3. Upload your `NotionPolicyWriterGPT.json` file from your download package
+
+---
+
+### ✍️ Step 3: Review and Customize (Optional)
+
+After upload, the builder will auto-fill fields such as:
+
+* Name: `NotionPolicyWriterGPT`
+* Description
+* Instructions
+* Model settings (GPT-4o, low temperature, etc.)
+
+You can:
+
+* Edit the name to something more specific (e.g., “Internal Policy Bot” or “SOP Assistant”)
+* Add a **profile picture** for your GPT (optional but makes it stand out)
+
+Then click **“Next”**
+
+---
+
+### 🔒 Step 4: Publish the GPT
+
+* Choose **Only me** (for private/internal use)
+* Or choose **Public** if you want to share it with teammates or the broader community
+* Click **“Publish”**
+
+Done. Your GPT is now live.
+
+---
+
+### 🧠 How to Use It
+
+Open your new GPT and start a conversation with prompts like:
+
+* “Create an Acceptable Use Policy for internal AI tools. Use my style.”
+* “Write a standard operating procedure for onboarding new engineers using Notion formatting.”
+* “Turn this messy policy doc into a clear, actionable one with bullet points and responsibilities.”
+
+---
+
+### 📄 Pro Tip: Use with the Included Notion Template
+
+Also included in your download is:
+
+📁 `Notion_Policy_Template.md`
+Use this as a Notion page template to maintain consistency across all policies and SOPs. It includes structure for:
+
+* Purpose and scope
+* Procedures or guidelines
+* Roles, responsibilities, and review cycles
+
+You can paste it into Notion as your master starting point.
+
+---
+
+### 💬 Support
+
+If you hit any issues or want to expand the GPT with:
+
+* Templates for different policy types (e.g., AI usage, onboarding, security)
+* Industry-specific language
+* Linked automations for content health reviews
+
+Let me know and we can iterate together.
+
 
